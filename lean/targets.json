@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-020124-4CB3-DimensionPreservingFuzzifyingIncreaseMaximalCoherence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Do there exist a finite dimension $d\\ge 1$, an outcome count $n>2$, an $n$-outcome positive operator-valued measure (POVM) $A$ on $\\mathbb C^d$, and a dimension-preserving fuzzifying operation $F$ as defined below such that\n$$\nC_{D_\\infty}^{\\max}(F(A))>C_{D_\\infty}^{\\max}(A)?\n$$",
+          "title": "Can dimension-preserving fuzzifying operations increase spectral-distance maximal coherence?",
+          "value": "This question asks whether changing Hilbert-space dimension is necessary for a strict increase under fuzzifying operations. The archived counterexample to general monotonicity increases the dimension from two to four."
+        },
+        "zh": {
+          "statement": "是否存在有限维数 $d\\ge 1$、结果数 $n>2$、$\\mathbb C^d$ 上有 $n$ 个结果的正算子值测量（POVM）$A$，以及下文定义的保持维数的模糊化操作 $F$，使得\n$$\nC_{D_\\infty}^{\\max}(F(A))>C_{D_\\infty}^{\\max}(A)?\n$$",
+          "title": "保持维数的模糊化操作能否提高测量的谱距离最大相干性？",
+          "value": "该子问考察模糊化操作是否必须改变希尔伯特空间的维数才能严格提高谱距离最大相干性。档案所载一般单调性反例的维数从二变为四。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Kyunghyun Baek",
+          "Yonggi Jo",
+          "Hyunchul Nha"
+        ],
+        "locator": "Trureturing dossier, Triage table, row on dimension-preserving fuzzifying operations. The paper defines that class on page 4 and poses the general monotonicity question in Section III.C on pages 6 and 7.",
+        "path": "README.md",
+        "prior_credit": "Baek, Jo, and Nha introduced the maximal-coherence quantity and posed the general monotonicity question. Credit for explicitly posing the dimension-preserving follow-up goes to the Trureturing dossier.",
+        "revision": "8cb0061792de9c51ae3f20ae7134b9a2fb6e53ca",
+        "sha256": "13cc4234aa6f33c1a95d17bbe9212c456e6c4053622c9b653aef04e1227ca32f"
+      },
+      "state": "preparing",
+      "target_digest": "66d45122c73601ce2ef30363e42c0ae656776bc27795f607ebe348a156ee32e9"
+    }
+  }
 }
